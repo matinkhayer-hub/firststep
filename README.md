@@ -27,7 +27,7 @@ unclear or worrying, the reward is far away, or something else is more tempting.
 You need [Python](https://www.python.org/downloads/) 3.9 or newer and [Git](https://git-scm.com/downloads).
 
 ```bash
-git clone <address of this repository> firststep
+git clone https://github.com/matinkhayer-hub/firststep.git
 cd firststep
 python3 -m venv .venv
 source .venv/bin/activate
