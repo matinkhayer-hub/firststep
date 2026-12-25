@@ -80,6 +80,8 @@ Full notes on 26 papers, 4 talks and 7 existing tools, including what could be r
 - Most studies involve university students and self-reported results.
 - If you change page while filling in a plan, the task and obstacle are kept but the other fields are cleared.
 - The interface is in English only.
+- Run and tested so far on macOS with Python 3.9 and Streamlit 1.50. The workflow in `.github/workflows` covers newer
+  Python versions, Linux and Windows, but it has not run yet.
 
 ## Development
 

@@ -80,7 +80,7 @@ practical ones (unclear, too big, distractions, reward too far away).
 Format: "If [situation], then I will [action]."
 
 ### [8] Gollwitzer & Sheeran (2006), *Advances in Experimental Social Psychology* — classic meta-analysis
-- Link: https://doi.org/10.1016/S0065-2601(06)38002-1 · **Access:** abstract page of the scanned chapter, plus the authors' own summary at the [US National Cancer Institute](https://cancercontrol.cancer.gov/brp/research/constructs/goal_intent_attain.pdf)
+- Link: https://doi.org/10.1016/S0065-2601%2806%2938002-1 · **Access:** abstract page of the scanned chapter, plus the authors' own summary at the [US National Cancer Institute](https://cancercontrol.cancer.gov/brp/research/constructs/goal_intent_attain.pdf)
 - **Sample:** 94 independent tests. **Comparison:** mostly people with a goal but no if-then plan.
 - **Finding:** d = .65 on goal attainment; d = .61 for problems with *getting started*.
 - **Limits:** written by the technique's main developers; later work shows this figure is too high (see [9]).

@@ -166,7 +166,7 @@ def page_check_in(content, store):
             for column, (outcome, label) in zip(
                 columns, [("started", "I started"), ("not_yet", "Not yet"), ("changed", "Plans changed")]
             ):
-                if column.button(label, key=f"{outcome}_{row['id']}", use_container_width=True):
+                if column.button(label, key=f"{outcome}_{row['id']}"):
                     store.record(row["id"], outcome, plans.clean(note)[: plans.MAX_TEXT])
                     st.session_state["check_in_message"] = replies[outcome]
                     st.rerun()
@@ -231,10 +231,10 @@ def page_data(content, store):
     if rows:
         columns = st.columns(2)
         columns[0].download_button(
-            "Export as JSON", storage.to_json(rows), "firststep-export.json", "application/json", use_container_width=True
+            "Export as JSON", storage.to_json(rows), "firststep-export.json", "application/json"
         )
         columns[1].download_button(
-            "Export as CSV", storage.to_csv(rows), "firststep-export.csv", "text/csv", use_container_width=True
+            "Export as CSV", storage.to_csv(rows), "firststep-export.csv", "text/csv"
         )
     else:
         st.write("There are no entries to export.")
