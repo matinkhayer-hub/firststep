@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Personal data must never be committed
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.damaged-*
+firststep-export*
+
+.DS_Store

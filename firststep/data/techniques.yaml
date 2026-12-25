@@ -1,0 +1,168 @@
+# All technique text, matching rules, evidence ratings and sources live here.
+# You can review or edit this file without reading any code.
+#
+# strength must be one of: strong, mixed, weak
+#   strong = several good studies agree, and the effect holds up for this kind of use
+#   mixed  = there is support, but it is small, uneven, disputed or indirect
+#   weak   = plausible, but little direct evidence for procrastination
+#
+# The link between an obstacle and a technique is a design choice of this project.
+# No study has tested it. Please keep "why" honest about that.
+
+obstacles:
+  - id: unclear
+    label: I don't know where to start
+    technique: small_step
+    why: You said the starting point is unclear. A vague task is easy to put off, so the first job is to make one piece of it concrete.
+  - id: too_big
+    label: It feels too big
+    technique: small_step
+    why: You said the task feels too big. Choosing one small piece gives you something you can begin without planning everything.
+  - id: boring
+    label: It is boring or frustrating
+    technique: contrast
+    why: You said the task is unpleasant. Recalling what you get from it, and naming what gets in the way, can make it feel more worthwhile.
+  - id: far_reward
+    label: The reward feels far away, or it feels pointless
+    technique: contrast
+    why: You said the benefit feels distant. This technique brings the benefit closer and then plans for what gets in the way.
+  - id: worry
+    label: I feel anxious about it
+    technique: name_feeling
+    why: You said the task makes you anxious. Naming the feeling can make room to start while it is still there.
+  - id: self_doubt
+    label: I doubt I can do it well enough
+    technique: name_feeling
+    why: You said you doubt how well it will go. Writing the doubt down as a prediction lets you test it with a small start.
+  - id: guilt
+    label: I feel bad about having delayed it
+    technique: kind_restart
+    why: You said the delay itself feels bad. Guilt can make a task even less inviting, so this begins with a kinder restart.
+  - id: distraction
+    label: I keep getting distracted
+    technique: shield
+    why: You said other things pull you away. Deciding in advance what you will do when that happens saves you from deciding in the moment.
+  - id: other
+    label: Something else, or I'm not sure
+    technique: shield
+    why: You weren't sure what makes it hard. A simple if-then plan is the most studied option here, so it is the general suggestion.
+
+techniques:
+  - id: small_step
+    name: Make it small and concrete
+    summary: Pick one piece of the task that is small enough to begin in a few minutes.
+    how: Choose something you could point to when it is done, such as "open the document and write the title".
+    strength: weak
+    evidence_note: >-
+      In a field experiment with 9,108 volunteers, splitting a yearly goal into small, flexible parts raised hours
+      by 8%. That was volunteering, not procrastination, so the support here is indirect.
+    sources: [rai2023]
+    prompts:
+      - id: pieces
+        label: What are two or three pieces of this task?
+        placeholder: "find the notes, choose a topic, write a rough outline"
+
+  - id: contrast
+    name: Picture the benefit, then the obstacle
+    summary: Think of the best result first, then of what inside you gets in the way, and plan for it.
+    how: The order matters. Start with the good result and only then turn to the obstacle.
+    strength: mixed
+    evidence_note: >-
+      Across 24 effects the average gain was small to medium (g = .34). It drops to about .24 after correcting for
+      missing studies, and to .28 when people do it alone from written instructions, as you do here.
+    sources: [wang2021, zhou2026]
+    prompts:
+      - id: benefit
+        label: What is the best thing about having this done?
+        placeholder: "I can enjoy the weekend without thinking about it"
+    backup:
+      cue_label: What in you is most likely to get in the way?
+      cue_placeholder: "I feel bored after two minutes"
+      action_label: What will you do when that happens?
+      action_placeholder: "finish only the line I am on, then decide"
+
+  - id: name_feeling
+    name: Name the feeling and start alongside it
+    summary: Put the feeling into words, then take a very small step without waiting for it to go away.
+    how: You don't have to feel ready. The step only needs to be small enough to do while you feel this way.
+    strength: mixed
+    evidence_note: >-
+      Longer emotion-skills training (9 weeks) reduced procrastination compared with a waiting list. This is a much
+      smaller version of that idea, and this short version has not been tested.
+    sources: [schuenemann2022, eckert2016]
+    prompts:
+      - id: feeling
+        label: What feeling shows up when you think about it?
+        placeholder: "nervous, tight in the chest"
+      - id: prediction
+        label: What do you expect to happen if you start?
+        placeholder: "I will see that I don't understand any of it"
+
+  - id: kind_restart
+    name: Restart kindly
+    summary: Answer yourself the way you would answer a friend in the same place, then take one step.
+    how: This is not an excuse for the delay. It is a way to return to the task without adding more weight to it.
+    strength: weak
+    evidence_note: >-
+      People who treat themselves more kindly tend to procrastinate less, but that is only a link. In one set of
+      experiments a short self-compassion exercise led to more study time after a failure. Procrastination itself was
+      not tested there.
+    sources: [sirois2014, breines2012]
+    prompts:
+      - id: friend
+        label: What would you say to a friend who had delayed this?
+        placeholder: "It happens to a lot of people. You can still begin from here."
+
+  - id: shield
+    name: Decide ahead with an if-then plan
+    summary: Link a moment you will notice to one action, so you don't have to decide when it comes.
+    how: Choose a moment that will really happen, such as "when I finish breakfast".
+    strength: mixed
+    evidence_note: >-
+      Across 642 tests, if-then plans helped on average (d = .36, or about .15 after a strict correction for missing
+      studies). For academic behaviour it was about .25. One experiment on academic procrastination found no effect.
+    sources: [sheeran2024, gustavson2017]
+    prompts: []
+    backup:
+      cue_label: What is most likely to pull you away?
+      cue_placeholder: "I pick up my phone"
+      action_label: What will you do when that happens?
+      action_placeholder: "put it in the other room and go back to the page"
+
+# Every plan ends in an if-then plan, whichever technique was suggested.
+core_plan:
+  name: If-then plan
+  strength: mixed
+  evidence_note: >-
+    Every plan here ends in an if-then sentence. The average effect in studies is small, and it was larger when people
+    used the exact "if ... then ..." form and rehearsed it.
+  sources: [sheeran2024, gustavson2017]
+
+sources:
+  - id: sheeran2024
+    citation: Sheeran, Listrom & Gollwitzer (2024). Meta-analysis of 642 tests of if-then plans.
+    url: https://doi.org/10.1080/10463283.2024.2334563
+  - id: gustavson2017
+    citation: Gustavson & Miyake (2017). Experiment with 177 students; no significant effect on academic procrastination.
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5608091/
+  - id: wang2021
+    citation: Wang, Wang & Gai (2021). Meta-analysis of mental contrasting with if-then plans.
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8149892/
+  - id: zhou2026
+    citation: Zhou et al. (2026). Small randomized trial with 81 students, one week of follow-up.
+    url: https://pubmed.ncbi.nlm.nih.gov/41601124/
+  - id: rai2023
+    citation: Rai et al. (2023). Field experiment on splitting goals, 9,108 volunteers.
+    url: https://pubmed.ncbi.nlm.nih.gov/36107684/
+  - id: schuenemann2022
+    citation: Schuenemann et al. (2022). Randomized trial of a 9-week emotion-regulation training, 148 students.
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8980531/
+  - id: eckert2016
+    citation: Eckert et al. (2016). Three studies on emotion-regulation skills and procrastination.
+    url: https://doi.org/10.1016/j.lindif.2016.10.001
+  - id: sirois2014
+    citation: Sirois (2014). Procrastination, stress and self-compassion in four samples (correlational).
+    url: https://eprints.whiterose.ac.uk/id/eprint/91791/
+  - id: breines2012
+    citation: Breines & Chen (2012). Four experiments on self-compassion and motivation to improve.
+    url: https://pubmed.ncbi.nlm.nih.gov/22645164/
