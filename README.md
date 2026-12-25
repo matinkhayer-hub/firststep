@@ -61,7 +61,7 @@ If the file is ever damaged, the app keeps it, starts a new one and tells you wh
 |---|---|---|
 | If-then plans | Mixed | 642 tests: average d = .36, about .15 after a strict correction for missing studies, .25 for academic behaviour. One experiment on academic procrastination found no effect. |
 | Picture the benefit, then the obstacle | Mixed | 24 effects: g = .34, about .24 after correction, .28 when done alone from written instructions. |
-| Name the feeling and start | Mixed | Longer emotion-skills training reduced procrastination. This short version is untested. |
+| Name the feeling and start | Weak | Longer emotion-skills training reduced procrastination. This short version is untested. |
 | Make it small | Weak | One large field experiment (+8% volunteering hours), not about procrastination. |
 | Restart kindly | Weak | Mostly correlational for procrastination. |
 

@@ -98,6 +98,22 @@ def test_delete_everything(app, temporary_database):
     assert "Sample report" not in text_of(app)
 
 
+def test_deleting_one_plan_also_clears_it_from_the_screen(app):
+    write_plan(app)
+    go(app, "History")
+    press(app, "Delete this plan")
+    go(app, "Make a plan")
+    assert "Sample report" not in text_of(app)
+    assert app.text_input(key="task").value == ""
+
+
+def test_the_if_then_evidence_is_shown_for_every_obstacle(app, content):
+    link = content["sources"][content["core_plan"]["sources"][0]]["url"]
+    for obstacle_id in content["obstacles"]:
+        app.radio(key="obstacle").set_value(obstacle_id).run()
+        assert any("if-then plan. Evidence: mixed" in item.value and link in item.value for item in app.caption)
+
+
 def test_damaged_database_is_explained(temporary_database):
     temporary_database.parent.mkdir()
     temporary_database.write_bytes(b"broken" * 500)

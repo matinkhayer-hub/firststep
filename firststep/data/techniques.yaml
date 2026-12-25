@@ -29,7 +29,7 @@ obstacles:
   - id: worry
     label: I feel anxious about it
     technique: name_feeling
-    why: You said the task makes you anxious. Naming the feeling can make room to start while it is still there.
+    why: You said the task makes you anxious. The idea here is that you can begin while the feeling is still there, instead of waiting for it to pass.
   - id: self_doubt
     label: I doubt I can do it well enough
     technique: name_feeling
@@ -85,7 +85,7 @@ techniques:
     name: Name the feeling and start alongside it
     summary: Put the feeling into words, then take a very small step without waiting for it to go away.
     how: You don't have to feel ready. The step only needs to be small enough to do while you feel this way.
-    strength: mixed
+    strength: weak
     evidence_note: >-
       Longer emotion-skills training (9 weeks) reduced procrastination compared with a waiting list. This is a much
       smaller version of that idea, and this short version has not been tested.

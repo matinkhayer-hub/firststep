@@ -47,7 +47,7 @@ tests/                       one file per module, plus the interface
 | Measure | Target | How it is checked |
 |---|---|---|
 | Install and first run | under 10 minutes | Follow the README in a fresh clone and time it |
-| Task to plan | under 3 minutes | Timed run in a browser. A real answer needs outside users |
+| Task to plan | under 3 minutes | **Not yet timed with a person.** The flow has four required answers; ask a few outside users |
 | Evidence is visible | Every technique has a reason, a strength and a link | Automated test |
 | Data stays in the user's hands | Export, deletion and recovery work | Automated tests |
 | Does it reduce procrastination? | **Unknown** | Needs a controlled study. The app cannot answer this |

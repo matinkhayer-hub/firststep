@@ -29,6 +29,12 @@ def local_date(iso_text):
     return f"{moment.day} {moment:%B %Y, %H:%M}"
 
 
+def forget_current_plan():
+    """Clear the plan that is still on screen, so that deleted text does not stay visible."""
+    for key in ("saved_plan", "task", "obstacle"):
+        st.session_state.pop(key, None)
+
+
 def show_sources(content, item):
     for source_id in item["sources"]:
         source = content["sources"][source_id]
@@ -57,8 +63,7 @@ def page_plan(content, store):
         )
         st.write("It is saved on this computer. When the moment has passed, open **Check in** to note what happened.")
         if st.button("Make another plan"):
-            for key in ("saved_plan", "task", "obstacle"):
-                st.session_state.pop(key, None)
+            forget_current_plan()
             st.rerun()
         return
 
@@ -102,10 +107,15 @@ def page_plan(content, store):
             key="first_step",
         )
         cue = st.text_input(
-            "When and where will you do it? If…",
+            "When and where will you do it? Finish the sentence: If…",
             max_chars=plans.MAX_TEXT,
-            placeholder="I finish breakfast and sit at my desk",
+            placeholder="I finish breakfast and sit at my desk, or: it is 9:00 and I am in the library",
             key="cue",
+        )
+        core = content["core_plan"]
+        links = ", ".join(f"[source {n}]({content['sources'][key]['url']})" for n, key in enumerate(core["sources"], 1))
+        st.caption(
+            f"This becomes an if-then plan. {STRENGTH_TEXT[core['strength']]}: small average effect in studies ({links})."
         )
         backup_cue = backup_action = ""
         if "backup" in technique:
@@ -196,6 +206,7 @@ def page_history(content, store):
             st.caption(f"Written {local_date(row['created_at'])}")
             if st.button("Delete this plan", key=f"delete_{row['id']}"):
                 store.delete(row["id"])
+                forget_current_plan()
                 st.rerun()
 
 
@@ -246,8 +257,8 @@ def page_data(content, store):
     st.write("This removes every entry at once and cannot be undone. Export first if you want to keep a copy.")
     if st.button("Delete everything", disabled=not rows and not copies):
         store.delete_everything()
-        for key in ("saved_plan", "recovered_to", "task", "obstacle"):
-            st.session_state.pop(key, None)
+        forget_current_plan()
+        st.session_state.pop("recovered_to", None)
         st.session_state["deleted_message"] = True
         st.rerun()
 

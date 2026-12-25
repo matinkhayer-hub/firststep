@@ -45,14 +45,35 @@ def _strip_opening(text, pattern):
     return stripped if re.search(r"\w", stripped) else text
 
 
+_DAY = r"(mon|tues|wednes|thurs|fri|satur|sun)day"
+# Answers that name a time or a place instead of an event, such as "after dinner" or "at 9".
+_TIME = re.compile(
+    rf"(after|before|during|tomorrow|tonight|at \d|on {_DAY}|"
+    rf"{_DAY}( (at|morning|afternoon|evening|night)|$)|"
+    r"\d{1,2}([:.]\d\d)?\s?(am|pm)?( (at|in|on|today|tomorrow|tonight)|$))\b",
+    re.IGNORECASE,
+)
+_PLACE = re.compile(r"(at|in|on) ", re.IGNORECASE)
+
+
+def _complete_cue(cue):
+    """Turn 'after dinner' into 'it is after dinner' so that the sentence reads naturally."""
+    if _TIME.match(cue):
+        return f"it is {cue}"
+    if _PLACE.match(cue):
+        return f"I am {cue}"
+    return cue
+
+
 def if_then(cue, action):
     """Build 'If ..., then I will ....' without doubling words the user already typed."""
-    cue = _strip_opening(cue, r"^(if|when)\s+").rstrip(" .,;")
+    cue = _strip_opening(cue, r"^(if|when|whenever|once|as soon as)\s+").rstrip(" .,;")
     action = _strip_opening(action, r"^(then\s+)?(i will|i'll|i’ll|i am going to|i'm going to)\s+")
     action = _strip_opening(action, r"^(then|to)\s+").rstrip(" .,;")
     first, _, rest = cue.partition(" ")
     if first.lower() in _CUE_OPENERS:
         cue = f"{first.lower()} {rest}".strip()
+    cue = _complete_cue(cue)
     # Actions start with a verb, so a single leading capital is only typing habit.
     if len(action) > 1 and action[0].isupper() and action[1].islower():
         action = action[0].lower() + action[1:]

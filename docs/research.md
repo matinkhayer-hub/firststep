@@ -146,6 +146,8 @@ Picture the good outcome, then the main inner obstacle, then plan for that obsta
 ### Related: deadlines — [16] Hyndman & Bisin (2026), *Psychological Science*
 - Link: https://pubmed.ncbi.nlm.nih.gov/42456006/ · **Access:** abstract only
 - **Finding:** a replication of the well-known Ariely & Wertenbroch study did **not** reproduce it: evenly spaced deadlines had a negligible effect.
+- **Limits:** one replication at one US university; sample size not in the abstract.
+- **Strength:** mixed, and it weakens the case for deadlines.
 - **For this project:** the app does not push self-set deadlines as a technique.
 
 ## Technique 4: self-compassion
@@ -155,7 +157,7 @@ Picture the good outcome, then the main inner obstacle, then plan for that obsta
 - **Sample:** four samples (145, 339 and 190 students, 94 adults).
 - **Finding:** a moderate negative link between procrastination and self-compassion (95% CI −.38 to −.23; the point estimate was unreadable in the PDF, so it is not given here).
 - **Limits:** correlational. It cannot show that self-compassion reduces procrastination.
-- **Strength:** weak as evidence for a technique.
+- **Strength:** weak as evidence for a technique. **For this project:** a reason to avoid blame, not proof that a kindness prompt works.
 
 ### [18] Breines & Chen (2012), *Personality and Social Psychology Bulletin* — 4 experiments
 - Link: https://pubmed.ncbi.nlm.nih.gov/22645164/ · **Access:** abstract only
@@ -173,32 +175,34 @@ used: I could open only a news digest about it, not the paper.*
 - **Sample:** 12 randomized trials, N = 718. **Comparison:** no treatment or waiting list.
 - **Finding:** all treatments g = .34 [.11, .56]; CBT g = .55 [.32, .77], from only three studies (N = 236).
 - **Limits:** measured right after treatment; 92% of studies had high risk of bias from lack of blinding.
-- **Strength:** strong that treatment helps somewhat, mixed on how much.
+- **Strength:** strong that treatment helps somewhat, mixed on how much. **For this project:** Help points people with lasting difficulty to professionals, because that is where the better evidence is.
 
 ### [20] van Eerde & Klingsieck (2018), *Educational Research Review* — meta-analysis
 - Link: https://dare.uva.nl/id/12627c11-4b2f-401a-b9fc-1a7ee4d7cf91 · **Access:** abstract only
 - **Sample:** 24 studies, N = 1,173.
 - **Finding:** a large reduction after interventions, stable at follow-up; CBT reduced procrastination more than the other types.
 - **Limits:** the abstract describes before/after change, which overstates effects compared with a control group.
-- **Strength:** strong for CBT as a treatment.
+- **Strength:** strong for CBT as a treatment. **For this project:** the app borrows small elements and does not claim these results.
 
 ### [21] Rozental et al. (2017), *Cognitive Behaviour Therapy* — one-year follow-up
 - Link: https://pubmed.ncbi.nlm.nih.gov/27682415/ · **Access:** abstract only
 - **Sample:** 150 adults, internet CBT with or without a guide. **Follow-up:** one year.
 - **Finding:** gains lasted (within-group d = .97 to 1.64).
 - **Limits:** within-group figures; no untreated group at one year.
-- **Strength:** mixed.
+- **Strength:** mixed. **For this project:** a 10-week programme can last; nothing here shows that a single plan does.
 
 ### [22] Rozental et al. (2018), *Behavior Therapy* — internet against group CBT
 - Link: https://pubmed.ncbi.nlm.nih.gov/29530258/ · **Access:** abstract only
 - **Sample:** 92 students, 8 weeks. **Follow-up:** 6 months.
 - **Finding:** both improved a lot. Afterwards the group format held its gains, while **self-guided internet CBT showed some signs of slipping back**.
+- **Limits:** no untreated group; effect sizes are within-group.
 - **Strength:** mixed. **For this project:** self-guided tools may fade. People with lasting difficulty should be pointed to real support.
 
 ### [23] Browarczyk et al. (2026), preprint — four-arm randomized trial
 - Link: https://doi.org/10.31234/osf.io/245au_v1 · **Access:** abstract only, **not peer reviewed**
 - **Sample:** 255 students, five weekly online group sessions. **Comparison:** waiting list. **Follow-up:** 6 months.
 - **Finding:** large effects against waiting list (d = 1.24 to 1.54), no difference between "realistic planning and timely beginning", working-time restriction and Pomodoro. 39.7% of completers reported some negative effect, mostly mild or moderate.
+- **Limits:** self-report; the waiting list was not followed to six months; students who asked for help.
 - **Strength:** mixed. **For this project:** no single behavioural trick is clearly best, so the app must not claim that its matching is optimal.
 
 ### [24] Mousavi, Rief & Wilhelm (2026), *Psychotherapy and Psychosomatics* — single-session trial
@@ -211,8 +215,8 @@ used: I could open only a news digest about it, not the paper.*
 ### [3] Eckert et al. (2016), *Learning and Individual Differences* — three studies, one randomized
 - Link: https://doi.org/10.1016/j.lindif.2016.10.001 · **Access:** abstract only
 - **Finding:** training to *tolerate and modify* unpleasant emotions reduced procrastination.
-- **Limits:** no effect size in the abstract.
-- **Strength:** mixed.
+- **Limits:** no effect size in the abstract; the training was far longer than a prompt in an app.
+- **Strength:** mixed for training, weak for a short version. **For this project:** the feeling step is offered, labelled weak.
 
 ### [4] Schuenemann et al. (2022), *Frontiers in Psychology* — randomized trial
 - Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8980531/ · **Access:** full text (results and limitations)
@@ -242,6 +246,7 @@ used: I could open only a news digest about it, not the paper.*
 - Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6042057/ · **Access:** full text (results)
 - **Sample:** 161 students. **Comparison:** waiting list. **Follow-up:** 8 weeks.
 - **Finding:** with daily text messages d = .57 [.18, .96]; **without them d = .29, and the interval includes zero**.
+- **Limits:** 34.8% had dropped out by the final follow-up; self-report; waiting-list comparison.
 - **Strength:** mixed. **For this project:** reminders and follow-up may matter more than content. This app has no push reminders, which is a real limit.
 
 ## Talks (transcripts read in full)
@@ -250,14 +255,26 @@ Talks explain ideas; they are not counted as evidence of effect.
 
 | # | Talk | Speaker | Used for | Caution |
 |---|---|---|---|---|
-| T1 | [Teaching Talk: Helping Students Who Procrastinate](https://www.youtube.com/watch?v=tqeL12xitMo) (59 min) | Tim Pychyl, then psychology faculty, Carleton University | Delay is not always procrastination; vague goals feel like "tomorrow", concrete ones like "today"; if-then plans; boredom, frustration and resentment go with delay | This is a re-upload by another channel. It presents willpower as a limited resource, an idea now widely disputed, so the app does not use it. |
-| T2 | [Here's the real reason you procrastinate](https://www.youtube.com/watch?v=xTEPNxx0MsA), TEDxNewcastle (15 min) | Fuschia Sirois, psychology professor | Procrastination as avoiding a feeling; task meaning; no blame | Says self-compassion is *effective* for reducing procrastination. The papers above support a link, not yet that conclusion. |
-| T3 | [Self Worth Theory](https://www.youtube.com/watch?v=52lZmIafep4), TEDxPrincetonU (21 min) | Nic Voge, Princeton University learning centre | Fear of failing as self-protection; tiny first steps | Speaker is a learning specialist, not a psychology researcher; the talk gives no data. |
-| T4 | [Interview on WOOP](https://www.youtube.com/watch?v=f9RzrFVYVJc) (51 min) | Gabriele Oettingen, psychology professor, New York University and Hamburg | The order matters: outcome first, then the inner obstacle; "if obstacle, then action" | A podcast interview, not a lecture, with the method's own developer. |
+| T1 | [Teaching Talk: Helping Students Who Procrastinate](https://www.youtube.com/watch?v=tqeL12xitMo) (59 min; uploaded 2022-11-15, recording date unclear) | Tim Pychyl, then psychology faculty, Carleton University | Delay is not always procrastination; vague goals feel like "tomorrow", concrete ones like "today"; if-then plans; boredom, frustration and resentment go with delay | This is a re-upload by another channel. It presents willpower as a limited resource, an idea now widely disputed, so the app does not use it. |
+| T2 | [Here's the real reason you procrastinate](https://www.youtube.com/watch?v=xTEPNxx0MsA), TEDxNewcastle (15 min; uploaded 2023-01-01) | Fuschia Sirois, psychology professor | Procrastination as avoiding a feeling; task meaning; no blame | Says self-compassion is *effective* for reducing procrastination. The papers above support a link, not yet that conclusion. |
+| T3 | [Self Worth Theory](https://www.youtube.com/watch?v=52lZmIafep4), TEDxPrincetonU (21 min; uploaded 2017-12-20) | Nic Voge, Princeton University learning centre | Fear of failing as self-protection; tiny first steps | Speaker is a learning specialist, not a psychology researcher; the talk gives no data. |
+| T4 | [Interview on WOOP](https://www.youtube.com/watch?v=f9RzrFVYVJc) (51 min; uploaded 2025-02-05) | Gabriele Oettingen, psychology professor, New York University and Hamburg | The order matters: outcome first, then the inner obstacle; "if obstacle, then action" | A podcast interview, not a lecture, with the method's own developer. |
 
 **Tried and not used** because no transcript was available: `mhFQA998WiA` and `5efBJgoMZKM` (other copies of T1),
 `Rrjc8Y6ZT28` (American Psychological Association interview with Sirois) and `FsvWs65qarc` (Oettingen).
 `Sl5fp6iKOII` turned out to be the same lecture as T1.
+
+## Has it been replicated?
+
+| Technique | Replication |
+|---|---|
+| If-then plans | Yes, across hundreds of tests in many areas. For academic procrastination, the one direct test found nothing [11]. |
+| Mental contrasting with a plan | Yes for goals in general (24 effects) [12]. The small academic procrastination trial [14] has no replication that I found. |
+| Small steps | No direct replication of the field experiment [15] found in this search. |
+| Self-compassion | The link appeared in four samples [17]. No replicated experiment on procrastination found. |
+| CBT | Yes, several separate trials favour it over waiting lists [19, 23, 24]. |
+| Emotion-regulation training | Two trials by overlapping authors [3, 4]. No independent replication found. |
+| Evenly spaced deadlines | Replication failed [16]. |
 
 ## Existing tools
 
