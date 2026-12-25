@@ -215,7 +215,7 @@ used: I could open only a news digest about it, not the paper.*
 ### [3] Eckert et al. (2016), *Learning and Individual Differences* — three studies, one randomized
 - Link: https://doi.org/10.1016/j.lindif.2016.10.001 · **Access:** abstract only
 - **Finding:** training to *tolerate and modify* unpleasant emotions reduced procrastination.
-- **Limits:** no effect size in the abstract; the training was far longer than a prompt in an app.
+- **Limits:** the abstract gives no effect size, sample size or training length.
 - **Strength:** mixed for training, weak for a short version. **For this project:** the feeling step is offered, labelled weak.
 
 ### [4] Schuenemann et al. (2022), *Frontiers in Psychology* — randomized trial
@@ -272,7 +272,7 @@ Talks explain ideas; they are not counted as evidence of effect.
 | Mental contrasting with a plan | Yes for goals in general (24 effects) [12]. The small academic procrastination trial [14] has no replication that I found. |
 | Small steps | No direct replication of the field experiment [15] found in this search. |
 | Self-compassion | The link appeared in four samples [17]. No replicated experiment on procrastination found. |
-| CBT | Yes, several separate trials favour it over waiting lists [19, 23, 24]. |
+| CBT | Yes, several separate trials favour it over a waiting list or no treatment [19, 23, 24]. |
 | Emotion-regulation training | Two trials by overlapping authors [3, 4]. No independent replication found. |
 | Evenly spaced deadlines | Replication failed [16]. |
 

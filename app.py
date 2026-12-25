@@ -115,7 +115,7 @@ def page_plan(content, store):
         core = content["core_plan"]
         links = ", ".join(f"[source {n}]({content['sources'][key]['url']})" for n, key in enumerate(core["sources"], 1))
         st.caption(
-            f"This becomes an if-then plan. {STRENGTH_TEXT[core['strength']]}: small average effect in studies ({links})."
+            f"This becomes an if-then plan. {STRENGTH_TEXT[core['strength']]}. Small average effect in studies ({links})."
         )
         backup_cue = backup_action = ""
         if "backup" in technique:
