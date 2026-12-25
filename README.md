@@ -1,3 +1,5 @@
+![First Step: turn a task you're avoiding into one small first step, shown as a staircase with the first step highlighted](docs/banner.png)
+
 # First Step
 
 A small, private tool for the moment you are avoiding a task. You name the task, say what makes it hard, and leave
